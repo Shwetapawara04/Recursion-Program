@@ -4,9 +4,6 @@ def factorial(n):
         return 1
 
     return n * factorial(n - 1)
-
-
-# Main Program
 number = 5
 
 result = factorial(number)
